@@ -22,7 +22,7 @@ This is the official implementation for the paper "*Rethink Sparse Signals for P
 ## :round_pushpin: Todo
 
 - [ ] Further curation of the code. 
-- [ ] Release the checkpoints of our SP-Ctrl on AP-10K. Coming soon!
+- [x] Release the checkpoints of our SP-Ctrl on AP-10K. Coming soon!
 - [x] Release the checkpoints of our SP-Ctrl on HumanArt.  
 - [x] Release the checkpoints of pre-trained ControlNet on AP-10K with different conditions.  
 - [x] Release the code for training, inference, evaluation, and visualization. 
@@ -70,7 +70,7 @@ You can download the following checkpoints and put them in `controlnet_checkpoin
 | ControlNet-ap10k-mask     | [link](https://pan.baidu.com/s/105X1ilHOfSu92Yxp69KVtg?pwd=2025) | `2025` | ControlNet for AP10K conditioned on mask.     |
 | ControlNet-ap10k-depth    | [link](https://pan.baidu.com/s/1-viY31UYLz48YxL0DP-xvw?pwd=2025) | `2025` | ControlNet for AP10K conditioned on depth.    |
 | ControlNet-ap10k-openpose | [link](https://pan.baidu.com/s/1Ni9Ia3kyYv6jei2N06gKxw?pwd=2025) | `2025` | ControlNet for AP10K conditioned on openpose. |
-| Ours-ap10k                | —                                                            | —      | Available in a few weeks.                     |
+| Ours-ap10k                | [link](https://pan.baidu.com/s/1MA1Rm2PY6tCqBaYwALXlIg?pwd=2025) | `2025` | Available in a few weeks.                     |
 | Ours-humanart             | [link](https://pan.baidu.com/s/18Zx4sElGpwkXi78YFGQ5gQ?pwd=2025) | `2025` | SP-Ctrl for HumanArt.                         |
 
 
